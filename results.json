@@ -1,0 +1,48 @@
+{
+  "rating_prediction": {
+    "global_mean": {
+      "rmse": 1.0447,
+      "mae": 0.8284
+    },
+    "user_item_bias": {
+      "rmse": 0.8725,
+      "mae": 0.6731
+    },
+    "matrix_factorization": {
+      "rmse": 0.8512,
+      "mae": 0.6528
+    }
+  },
+  "ranking": {
+    "random": {
+      "precision@10": 0.002,
+      "recall@10": 0.0013,
+      "hit_rate@10": 0.0199
+    },
+    "popularity": {
+      "precision@10": 0.1238,
+      "recall@10": 0.0995,
+      "hit_rate@10": 0.5515
+    },
+    "matrix_factorization": {
+      "precision@10": 0.0138,
+      "recall@10": 0.0128,
+      "hit_rate@10": 0.1213
+    },
+    "mf_min20_ratings": {
+      "precision@10": 0.0558,
+      "recall@10": 0.0475,
+      "hit_rate@10": 0.3555
+    },
+    "mf_plus_popularity": {
+      "precision@10": 0.1321,
+      "recall@10": 0.1075,
+      "hit_rate@10": 0.5731
+    }
+  },
+  "best_params": {
+    "n_factors": 100,
+    "reg": 0.1,
+    "pop_weight": 0.6
+  }
+}
